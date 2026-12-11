@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+.start-screen {
+    display: flex;
+    width: 1300px;
+    height: 1300px;
+    background-color: rgb(239, 224, 255);
+    border: solid 1px rebeccapurple;
+    border-radius: 15px;
+    margin: 400px auto;
+    flex-direction: column;
+}
+
+.start-screen_tytle {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 35px;
+    color: rgb(80, 33, 126);
+    margin: 60px auto;
+}
+
+.test-button {
+    width: 200px;
+    height: 100px;
+    font-size: 30px;
+    margin: 60px auto;
+}
