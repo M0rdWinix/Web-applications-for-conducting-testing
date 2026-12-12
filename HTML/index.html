@@ -9,16 +9,39 @@
     <!-- <script defer src="../JS/text.js"></script> -->
     <script type="module" src="../JS/testsLoader.js"></script>
 
-    <link rel="stylesheet" href="../CSS/style.css">
+    <script defer src="../JS/testSetting.js"></script>
+
     <link rel="stylesheet" href="../CSS/reset.css">
+    <link rel="stylesheet" href="../CSS/style.css">
 </head>
 
 <body>
     <div class="start-screen">
         <h1 class="start-screen_tytle">Выберите Тест</h1>
-        <!-- <button class="test-button" type="button">button</button> -->
 
         <div class="list-of-tests"></div>
+
+        <div class="overlay">
+
+            <div class="settingOfTest">
+                <button type="button" class="settingOfTest_closeButton"> Close </button>
+
+                <h2 class="settingOfTest_name">Название теста</h2>
+
+                <p class="settingOfTest_description">Описание теста</p>
+
+                <label for="choice">Выберите сложность для теста:</label>
+
+                <select id="choice" name="choice">
+                    <option value="Easy" selected>Лёгкий</option>
+                    <option value="Medium">Средний</option>
+                    <option value="Hard">Сложный</option>
+                </select>
+
+                <button type="button" class="settingOfTest_startButton">Start</button>
+            </div>
+
+        </div>
 
     </div>
     </div>
