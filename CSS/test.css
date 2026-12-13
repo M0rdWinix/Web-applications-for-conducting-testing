@@ -1,6 +1,6 @@
 body {
     font-family: 'Courier New', Courier, monospace;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(145, 145, 145);
     color: #e0e0e0;
     display: flex;
     justify-content: center;
@@ -38,7 +38,6 @@ h1 {
     margin-bottom: 25px;
 }
 
-/* Варианты ответов */
 .options-container {
     display: flex;
     flex-direction: column;
