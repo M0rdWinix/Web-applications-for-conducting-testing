@@ -1,4 +1,4 @@
-export const tests = [
+export const topics = [
   {
     id: 1,
     title: "Основы JavaScript",
