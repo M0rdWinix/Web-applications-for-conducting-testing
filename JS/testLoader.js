@@ -22,7 +22,6 @@ function initQuiz() {
 
     if (!topic || questions.length === 0) {
         testScreen.innerHTML = "<p>Вопросы для этого теста не найдены.</p>"
-        return
     }
 
     titleEl.textContent = `Тест: ${topic.title}`

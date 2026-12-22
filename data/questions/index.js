@@ -1,23 +1,23 @@
-import { javascriptQuestions } from "./javascript.js";
-import { htmlQuestions } from "./html.js";
-import { cssQuestions } from "./css.js";
-import { gitQuestions } from "./git.js";
-import { typescriptQuestions } from "./typescript.js";
-import { reactQuestions } from "./react.js";
-import { nodejsQuestions } from "./nodejs.js";
-import { sqlQuestions } from "./sql.js";
-import { restApiQuestions } from "./rest-api.js";
-import { securityQuestions } from "./security.js";
+import { javascriptTopic } from "./javascript.js"
+import { htmlTopic } from "./html.js"
+import { cssTopic } from "./css.js"
+import { gitTopic } from "./git.js"
+import { typescriptTopic } from "./typescript.js"
+import { reactTopic } from "./react.js"
+import { nodejsTopic } from "./nodejs.js"
+import { sqlTopic } from "./sql.js"
+import { restApiTopic } from "./rest-api.js"
+import { securityTopic } from "./security.js"
 
-export const questions = [
-  ...javascriptQuestions,
-  ...htmlQuestions,
-  ...cssQuestions,
-  ...gitQuestions,
-  ...typescriptQuestions,
-  ...reactQuestions,
-  ...nodejsQuestions,
-  ...sqlQuestions,
-  ...restApiQuestions,
-  ...securityQuestions,
-];
+export const questionTopics = [
+    javascriptTopic,
+    htmlTopic,
+    cssTopic,
+    gitTopic,
+    typescriptTopic,
+    reactTopic,
+    nodejsTopic,
+    sqlTopic,
+    restApiTopic,
+    securityTopic,
+]
