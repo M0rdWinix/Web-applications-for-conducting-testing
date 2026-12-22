@@ -1,55 +1,47 @@
 export const gitQuestions = [
     {
-        id: 46,
         topicId: 4,
         text: "Какая команда создаёт новый локальный репозиторий?",
         options: ["git clone", "git init", "git start"],
         correct: 1,
     },
     {
-        id: 47,
         topicId: 4,
         text: "Какая команда добавляет изменения в индекс (staging area)?",
         options: ["git commit", "git add", "git push"],
         correct: 1,
     },
     {
-        id: 48,
         topicId: 4,
         text: "Какая команда фиксирует изменения с сообщением?",
         options: ["git commit -m \"...\"", "git save", "git log"],
         correct: 0,
     },
     {
-        id: 49,
         topicId: 4,
         text: "Какая команда создаёт новую ветку?",
         options: ["git branch new-branch", "git new new-branch", "git checkout new-branch"],
         correct: 0,
     },
     {
-        id: 50,
         topicId: 4,
         text: "Какая команда переключает на другую ветку?",
         options: ["git switch branch", "git move branch", "git goto branch"],
         correct: 0,
     },
     {
-        id: 51,
         topicId: 4,
         text: "Какая команда отправляет локальные коммиты в удалённый репозиторий?",
         options: ["git pull", "git push", "git fetch"],
         correct: 1,
     },
     {
-        id: 52,
         topicId: 4,
         text: "Какая команда получает изменения из удалённого репозитория и сливает их?",
         options: ["git push", "git pull", "git commit"],
         correct: 1,
     },
     {
-        id: 53,
         topicId: 4,
         text: "Что такое merge conflict?",
         options: [
@@ -60,21 +52,18 @@ export const gitQuestions = [
         correct: 0,
     },
     {
-        id: 54,
         topicId: 4,
         text: "Какая команда показывает историю коммитов?",
         options: ["git log", "git history", "git show"],
         correct: 0,
     },
     {
-        id: 55,
         topicId: 4,
         text: "Какая команда клонирует удалённый репозиторий?",
         options: ["git init", "git clone", "git fetch"],
         correct: 1,
     },
     {
-        id: 56,
         topicId: 4,
         text: "Что делает команда git status?",
         options: [
@@ -85,14 +74,12 @@ export const gitQuestions = [
         correct: 0,
     },
     {
-        id: 57,
         topicId: 4,
         text: "Какая команда отменяет изменения в рабочей директории до последнего коммита?",
         options: ["git restore file", "git delete file", "git reset --hard file"],
         correct: 0,
     },
     {
-        id: 58,
         topicId: 4,
         text: "Что такое pull request (merge request)?",
         options: [
@@ -103,14 +90,12 @@ export const gitQuestions = [
         correct: 0,
     },
     {
-        id: 59,
         topicId: 4,
         text: "Какая команда перебазирует текущую ветку на другую?",
         options: ["git rebase", "git merge", "git cherry-pick"],
         correct: 0,
     },
     {
-        id: 60,
         topicId: 4,
         text: "Что делает файл .gitignore?",
         options: [
