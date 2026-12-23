@@ -1,4 +1,5 @@
 import { getQuestionsByTopic, getTopicById } from "../data/index.js"
+import { storage } from "./storage.js"
 
 let currentQuestionIndex = 0
 let correctAnswersCount = 0
@@ -11,18 +12,29 @@ const testScreen = document.getElementById('test-screen')
 const resultScreen = document.getElementById('result-screen')
 const finalScoreEl = document.getElementById('final-score')
 const titleEl = document.querySelector("#test-screen h1")
+const btnRestart = document.getElementById('btn-restart')
+const btnHome = document.getElementById('btn-home')
 
 
 function initQuiz() {
-    const topicId = Number(sessionStorage.getItem("selectedTopicId")) || 1
+    const rawTopicId = sessionStorage.getItem("selectedTopicId")
 
+    if (!rawTopicId) {
+        window.location.href = "index.html"
+        return
+    }
+
+    const topicId = Number(rawTopicId)
     const topic = getTopicById(topicId)
-    
     questions = getQuestionsByTopic(topicId)
 
     if (!topic || questions.length === 0) {
         testScreen.innerHTML = "<p>Вопросы для этого теста не найдены.</p>"
+        return
     }
+
+    currentQuestionIndex = 0
+    correctAnswersCount = 0
 
     titleEl.textContent = `Тест: ${topic.title}`
     loadQuestion()
@@ -81,6 +93,31 @@ function showResults() {
     testScreen.style.display = 'none'
     resultScreen.style.display = 'block'
     finalScoreEl.textContent = `${correctAnswersCount} / ${questions.length}`
+
+    saveAttempt()
 }
+
+function saveAttempt() {
+    const topicId = String(sessionStorage.getItem("selectedTopicId"))
+
+    const history = storage.get("testHistory", {})
+    const attempts = history[topicId] || []
+
+    attempts.push({
+        correct: correctAnswersCount,
+        total: questions.length,
+        date: new Date().toISOString(),
+    })
+
+    history[topicId] = attempts
+    storage.set("testHistory", history)
+}
+
+btnRestart?.addEventListener('click', () => location.reload())
+
+btnHome?.addEventListener('click', () => {
+    sessionStorage.removeItem("selectedTopicId")
+    window.location.href = "index.html"
+})
 
 initQuiz()

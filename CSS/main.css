@@ -178,3 +178,10 @@ body {
 .list-of-tests::-webkit-scrollbar-thumb:hover {
     background: #777777;
 }
+
+.list-item_best {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    color: #e04a4a;
+    margin-top: 6px;
+}

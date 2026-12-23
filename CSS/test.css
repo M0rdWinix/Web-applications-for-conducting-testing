@@ -109,3 +109,25 @@ input[type="radio"] {
 .btn-restart:hover {
     background-color: #4a4a4a;
 }
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-home {
+    background-color: #4a6ee0;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-home:hover {
+    background-color: #5b7ef0;
+}
